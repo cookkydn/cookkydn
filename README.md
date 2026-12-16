@@ -17,7 +17,7 @@
 
 - 🔭 Currently working on **an event planner web app, my school projects, and my homelab**
 - 👯 Looking to collaborate on **[zgb](https://github.com/cookkydn/zgb)** (Game Boy emulator written from scratch in Zig)
-- 📝 Writing technical articles on **[enicolas.me](https://enicolas.me)**
+- 📝 Writing my life on **[enicolas.me](https://enicolas.me)**
 - 💬 Ask me about **low-level systems, emulators, or why I prefer hand-crafted code over AI**
 - ⚡ Fun fact: **I actually enjoy untangling messy, complex codebases** 😉
 
